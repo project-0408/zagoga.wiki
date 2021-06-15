@@ -1,7 +1,0 @@
-- Spring Boot DevTools
-- Lombok
-- Spring Web
-- Mustache
-- OAuth2 Client
-- MySQL Driver
-- MyBatis Framework
